@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speak-out-loud"
+version = "0.1.0"
+description = "Windows utility for reading selected text from any application with OpenAI text-to-speech."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [
+  { name = "ahacker-1", email = "info@theaiconsultingnetwork.com" }
+]
+keywords = ["accessibility", "openai", "text-to-speech", "tts", "windows"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Win32 (MS Windows)",
+  "Intended Audience :: End Users/Desktop",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+  "Topic :: Utilities"
+]
+dependencies = [
+  "httpx>=0.27.0",
+  "comtypes>=1.4.8",
+  "pynput>=1.7.7",
+  "sounddevice>=0.4.6"
+]
+
+[project.urls]
+Homepage = "https://github.com/ahacker-1/speak-out-loud"
+Issues = "https://github.com/ahacker-1/speak-out-loud/issues"
+Source = "https://github.com/ahacker-1/speak-out-loud"
+
+[project.scripts]
+speak-out-loud = "text_reader.app:main"
+
+[tool.setuptools.packages.find]
+include = ["text_reader*"]

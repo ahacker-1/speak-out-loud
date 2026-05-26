@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible problem with Speak Out Loud
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please do not include API keys, private selected text, or other secrets.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the behavior you saw and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the app, selected text type, and command or control you used.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Press ...
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 23H2
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: Python 3.12.3
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error text
+      description: Remove API keys and private selected text before pasting.
+      render: text
